@@ -1,0 +1,28 @@
+import sys
+import importlib
+
+packages = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "torch",
+    "transformers",
+    "multipart",  # python-multipart
+]
+
+print("\n=== Environment Versions ===\n")
+
+# Python details
+print(f"Python version : {sys.version}")
+print(f"Python exec    : {sys.executable}\n")
+
+# Libraries
+for pkg in packages:
+    try:
+        module = importlib.import_module(pkg)
+        version = getattr(module, "__version__", "unknown")
+        print(f"{pkg}: {version}")
+    except ModuleNotFoundError:
+        print(f"{pkg}: NOT INSTALLED")
+
+print("\n============================\n")

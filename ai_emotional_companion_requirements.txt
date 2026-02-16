@@ -1,0 +1,22 @@
+AI Emotional Companion – Requirements
+
+Programming Languages: - Python 3.10+ - JavaScript (ES6) - HTML5 - CSS3
+
+Backend Frameworks & Libraries: - fastapi - uvicorn - pydantic - torch
+(PyTorch, CUDA required) - transformers - python-multipart (commonly
+required by FastAPI deployments)
+
+Frontend: - Vanilla JavaScript (no external framework)
+
+Model: - mistralai/Mistral-7B-Instruct-v0.2
+
+Notes: - CUDA-enabled GPU is mandatory. - Designed for single-process,
+single-model execution.
+
+
+Versions:
+fastapi: 0.127.1
+uvicorn: 0.40.0
+pydantic: 2.12.5
+torch: 2.5.1
+transformers: 4.57.3
